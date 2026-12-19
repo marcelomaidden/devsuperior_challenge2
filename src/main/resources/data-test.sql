@@ -17,7 +17,7 @@ INSERT INTO tb_atividades
 (id, nome, descricao, preco, categoria_id)
 VALUES (
     2, 'Oficina de GitHub', 'Controle versões de seus projetos',
-    80.00, 2
+    50.00, 2
 );
 
 INSERT INTO tb_atividade_participante
@@ -33,3 +33,11 @@ VALUES
 (2, 1),
 (2, 3),
 (2, 4);
+
+
+INSERT INTO tb_blocos
+(inicio, fim, atividade_id)
+VALUES
+('2017-09-25 08:00:00', '2017-09-25 11:00:00', 1),
+('2017-09-25 14:00:00', '2017-09-25 18:00:00', 2),
+('2017-09-26 08:00:00', '2017-09-26 11:00:00', 2)
